@@ -29,6 +29,20 @@
       "tintColor": "0F6E7C",
       "size": 979071,
       "minOSVersion": "18.0"
+    },
+    {
+      "name": "Desk",
+      "bundleIdentifier": "com.mangogrove.desk.ios",
+      "developerName": "Jake Norbury",
+      "version": "1.0.0",
+      "versionDate": "2026-11-28T08:03:17Z",
+      "versionDescription": "Desk 1.0.0: native SwiftUI iOS command surface for Desk v2 over Tailscale, with live voice bridge, interactive ANSI terminal, Face ID local Space unlock, QR pairing, and full-bleed app icon. Unsigned; AltStore signs it on install.",
+      "downloadURL": "https://github.com/jn04dev/YTLite_v5.2o/releases/download/desk-1.0.0/Desk-1.0.0.ipa",
+      "localizedDescription": "Desk: native iPhone command surface for Desk v2 over Tailscale. Monitor agent Spaces in real time, talk through live voice, run interactive terminal sessions, review artifacts, and approve decisions with Face ID gated local access.",
+      "iconURL": "https://github.com/jn04dev/YTLite_v5.2o/releases/download/desk-1.0.0/Desk-icon.png",
+      "tintColor": "F5A623",
+      "size": 5158885,
+      "minOSVersion": "18.0"
     }
   ],
   "news": []
