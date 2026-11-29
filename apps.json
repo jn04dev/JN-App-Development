@@ -1,7 +1,7 @@
 {
-  "name": "Jake's YouTube Plus",
+  "name": "JN App Development",
   "identifier": "com.jn04dev.ytlite-source",
-  "sourceURL": "https://raw.githubusercontent.com/jn04dev/YTLite_v5.2o/main/apps.json",
+  "sourceURL": "https://raw.githubusercontent.com/jn04dev/JN-App-Development/main/apps.json",
   "apps": [
     {
       "name": "YouTube+ 21.13.6 (last free)",
@@ -10,7 +10,7 @@
       "version": "21.13.6",
       "versionDate": "2026-03-31T02:51:07Z",
       "versionDescription": "[STABLE] Last FREE YouTube Plus (YTLite v5.2b4) for iOS 16+, matched to YouTube 21.13.6 - the community last-good pairing before 21.14+ broke the free tweak's hooks. Home-screen title is 'YouTube+' and it uses the .ytplus bundle id, so it installs ALONGSIDE the official App Store YouTube. The bundled OpenYoutube Safari extension is stripped so free-account sideloading doesn't hit AltStore error 3011. Mirrored from diarrhea3/YTLiteDiarrhea ytp-75.",
-      "downloadURL": "https://github.com/jn04dev/YTLite_v5.2o/releases/download/ytp-free-21.13.6/21.13.6_YouTubePlus_5.2b4_ytplus_slim.ipa",
+      "downloadURL": "https://github.com/jn04dev/JN-App-Development/releases/download/ytp-free-21.13.6/21.13.6_YouTubePlus_5.2b4_ytplus_slim.ipa",
       "localizedDescription": "The last functional FREE version of YouTube Plus (YTLite v5.2b4) for iOS 16+, paired with its matching YouTube 21.13.6. Ad blocking, Picture-in-Picture, Return YouTube Dislikes, quality selection, downloads, feed and tab customization. Installs as 'YouTube+' alongside the official YouTube app (distinct bundle id). Community-recommended last-good pairing before YouTube 21.14+ refactored away the free tweak's hooks. Mirrored from diarrhea3/YTLiteDiarrhea.",
       "iconURL": "https://raw.githubusercontent.com/dayanch96/YTLite/main/Icon.png",
       "tintColor": "34C759",
@@ -23,9 +23,9 @@
       "version": "0.5",
       "versionDate": "2026-11-18T17:51:00Z",
       "versionDescription": "After you retake the placement test and tap \"Empezar\", you start fresh in that town, even if it is the same one, so no offer to step down comes straight away; if your saved progress ever cannot be read, a short notice now says so. Unsigned; AltStore signs it on install.",
-      "downloadURL": "https://github.com/jn04dev/YTLite_v5.2o/releases/download/ratito-0.5/Ratito-0.5.ipa",
+      "downloadURL": "https://github.com/jn04dev/JN-App-Development/releases/download/ratito-0.5/Ratito-0.5.ipa",
       "localizedDescription": "Ratito: a quick Spanish game to tap in place of social media. A short adaptive test finds your level, or pick any level; then rounds of about a minute, with Mexican Spanish voices, spaced review of what you miss, and a streak across the day.",
-      "iconURL": "https://github.com/jn04dev/YTLite_v5.2o/releases/download/ratito-0.5/Ratito-icon.png",
+      "iconURL": "https://github.com/jn04dev/JN-App-Development/releases/download/ratito-0.5/Ratito-icon.png",
       "tintColor": "0F6E7C",
       "size": 979071,
       "minOSVersion": "18.0"
@@ -37,9 +37,9 @@
       "version": "1.0.1",
       "versionDate": "2026-11-28T08:43:28Z",
       "versionDescription": "Desk 1.0.1: fixes blocked-pane permission approvals with direct Allow Once, Always Allow, and Deny keystrokes, live visible prompt previews, and Face ID local-Space permission support. Unsigned; AltStore signs it on install.",
-      "downloadURL": "https://github.com/jn04dev/YTLite_v5.2o/releases/download/desk-1.0.1/Desk-1.0.1.ipa",
+      "downloadURL": "https://github.com/jn04dev/JN-App-Development/releases/download/desk-1.0.1/Desk-1.0.1.ipa",
       "localizedDescription": "Desk: native iPhone command surface for Desk v2 over Tailscale. Monitor agent Spaces in real time, talk through live voice, run interactive terminal sessions, review artifacts, and approve decisions with Face ID gated local access.",
-      "iconURL": "https://github.com/jn04dev/YTLite_v5.2o/releases/download/desk-1.0.1/Desk-icon.png",
+      "iconURL": "https://github.com/jn04dev/JN-App-Development/releases/download/desk-1.0.1/Desk-icon.png",
       "tintColor": "F5A623",
       "size": 5177430,
       "minOSVersion": "18.0"
