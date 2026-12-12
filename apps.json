@@ -43,6 +43,20 @@
       "tintColor": "F5A623",
       "size": 7903217,
       "minOSVersion": "18.0"
+    },
+    {
+      "name": "Flora",
+      "bundleIdentifier": "com.florafarms.floraphone.sandbox",
+      "developerName": "Jake Norbury",
+      "version": "1.0.0",
+      "versionDate": "2026-12-12T05:13:15Z",
+      "versionDescription": "Flora 1.0.0 (1212): Stage 1 native SwiftUI pilot with Mail, Phone, Messages, Tasks, Contacts, Work Orders, Document Scan, Live Voice, and Owner Desk web drawers. Unsigned; AltStore/SideStore signs it on install.",
+      "downloadURL": "https://github.com/jn04dev/JN-App-Development/releases/download/flora-1.0.0/Flora-1.0.0.ipa",
+      "localizedDescription": "Flora: calm native SwiftUI iOS pilot for Mail, Phone, Messages, Tasks, Contacts, Work Orders, Document Scan, Live Voice, and Odoo 20 desks.",
+      "iconURL": "https://github.com/jn04dev/JN-App-Development/releases/download/flora-1.0.0/Flora-icon.png",
+      "tintColor": "2E5A44",
+      "size": 1900645,
+      "minOSVersion": "17.0"
     }
   ],
   "news": []
