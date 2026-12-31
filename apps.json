@@ -34,14 +34,14 @@
       "name": "Desk",
       "bundleIdentifier": "com.mangogrove.desk.ios",
       "developerName": "Jake Norbury",
-      "version": "1.6.0",
-      "versionDate": "2026-12-29T07:18:27Z",
-      "versionDescription": "### New Features\n\n- Inbox sidebar: Spaces are sorted into Pinned, Needs You and Working. A Flat List switch brings back the single list.\n- Settle a Space as Finished, Paused or Dropped with one tap. Its agent is not touched, and the Space comes back by itself.\n- Calendar: a month view of settled Spaces in the agenda, with a jump to each one.\n- Sidebar groups: drag Spaces into groups that you name. A Space that waits for you still shows under Needs You.\n- Needs You panel on the Mac: floats over other apps while Desk is in the background, and never takes the keyboard.\n- Decision cards show checked facts and what changed since you last looked. You can write to the agent without deciding yet, and Mac and iPhone share the draft.\n- Approvals in the agenda: commands that wait for your approval, each with its own Approve and Dismiss buttons.\n- File Map: the Files page is now a map of every project, with an Index that you can search beside it. Changes to the map never change a file.\n- Tables can be copied or shared as a PNG picture.\n- Alerts that follow you: the iPhone stays quiet while you use the Mac, and rings when you leave it.\n- Needs You widget for the iPhone Home Screen and Lock Screen. The text of private Spaces never reaches it.\n- Quiet Standby: during a Live Voice call, Desk sends no microphone sound until somebody speaks close by. Off by default.\n- Point At: draw a box on an image in the preview and add the file, the place and a note to your message.\n- Agent Memory: search past agent sessions and set storage limits in Settings. Off by default.\n- Full Changelog: read what changed in every version, in Settings on Mac and iPhone.\n\n### Bug Fixes\n\n- The Mac Feed no longer flashes older messages for a moment and jumps back.\n- Permission requests in the agenda are shown word for word, so a table or a link can no longer hide part of a request.\n- Long permission requests in the Mac agenda show Review in place of Allow, so you see the whole request first.\n- HTML previews load responsive images and images that a page adds by script.\n- Agent Memory leaves out Codex sessions that changed files in private folders.\n- Unpair erases the sign-ins on the device at once, also while the iPhone switches hosts.\n- Confirm cards for Live Voice tasks show the whole text, and wait their turn in place of replacing each other.\n\n### Improvements\n\n- The Mac update window is larger and lists the changes by category.\n- Tables show as real tables in the agenda, the Decision Queue, the Roadmap, bookmarks and the artifact viewers.\n- Tables keep line breaks in their cells, have clearer headers and rows, and scroll sideways when they are wide.\n- A short \"Copied\" sign confirms a copy on Mac and iPhone.\n- An alert goes away on every device where Desk runs once its question is answered.",
-      "downloadURL": "https://github.com/jn04dev/JN-App-Development/releases/download/desk-1.6.0/Desk-1.6.0.ipa",
+      "version": "1.6.2",
+      "versionDate": "2026-12-31T12:11:50Z",
+      "versionDescription": "Desk 1.6.2 adds plain terminals, shells that run without an AI agent.\n- New Terminal opens a plain terminal you can type and paste into.\n- Plain terminals need Desk Server on the Mac to be up to date.\n- The terminal bar now starts with Paste and has Control D and Control Z.\n- An optional setting adds a Face ID or Touch ID check for plain terminals.\n- Devices paired before this release must pair again to pass the check.\n- The Agenda now has Needs You, Today and Live Work sections.\n- Watching a terminal no longer resizes it.\n- Files is now called File Map and opens on readable projects.\n- A seven-step Help Tour opens once by itself.",
+      "downloadURL": "https://github.com/jn04dev/JN-App-Development/releases/download/desk-1.6.2/Desk-1.6.2.ipa",
       "localizedDescription": "Desk: native iPhone command surface for Desk v2 over Tailscale. Monitor agent Spaces in real time, talk through live voice, run interactive terminal sessions, review artifacts, manage Linear Lanes, and approve decisions in one unified Queue.",
-      "iconURL": "https://github.com/jn04dev/JN-App-Development/releases/download/desk-1.6.0/Desk-icon.png",
+      "iconURL": "https://github.com/jn04dev/JN-App-Development/releases/download/desk-1.6.2/Desk-icon.png",
       "tintColor": "F5A623",
-      "size": 13931474,
+      "size": 15073250,
       "minOSVersion": "18.0",
       "appPermissions": {
         "entitlements": [
@@ -49,6 +49,7 @@
         ],
         "privacy": {
           "NSCameraUsageDescription": "Scan pairing QR codes from Desk v2 Settings on your Mac.",
+          "NSFaceIDUsageDescription": "Desk asks for Face ID before you open a plain terminal on your Mac or type into one. It asks only if you turned this check on in Settings.",
           "NSMicrophoneUsageDescription": "Stream your voice to your Mac Antigravity Live Voice session over Tailscale."
         }
       }
